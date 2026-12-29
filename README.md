@@ -22,7 +22,7 @@
 
 ### 🚀 About Me
 
-- 🎓 **Education:** BS Computer Science (Final Year) @ Kohat University of Science & Technology
+- 🎓 **Education:** BS Computer Science  @ Kohat University of Science & Technology
 - 💻 **Core Role:** Full-Stack Web Developer
 - 📌 **Featured FYP:** **Nutrismart AI** — An AI-driven personal diet & fitness planner web platform.
 - ⚡ **Current Focus:** Building responsive interfaces with React.js & Tailwind CSS, backed by Firebase & AWS.
